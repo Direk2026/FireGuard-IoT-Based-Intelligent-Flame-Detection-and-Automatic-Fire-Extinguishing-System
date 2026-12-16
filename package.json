@@ -4,7 +4,10 @@
   "main": "expo-router/entry",
   "dependencies": {
     "@expo/ui": "~58.0.30",
+    "@react-native-community/slider": "5.2.1",
+    "eas": "^0.1.0",
     "expo": "~58.1.0",
+    "expo-build-properties": "~58.0.12",
     "expo-constants": "~58.0.16",
     "expo-device": "~58.0.5",
     "expo-font": "~58.0.12",
